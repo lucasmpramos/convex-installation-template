@@ -1,0 +1,14 @@
+{
+  "name": "convex-installation-template",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "deploy": "convex deploy --yes",
+    "codegen": "convex codegen"
+  },
+  "devDependencies": {
+    "convex": "^1.16.0",
+    "typescript": "^5.7.3"
+  }
+}
